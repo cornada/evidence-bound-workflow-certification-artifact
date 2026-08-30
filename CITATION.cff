@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this method artifact, please cite the accompanying manuscript."
+title: "Evidence-Bound Workflow Certification: Method Artifact"
+type: software
+version: 1.0.0
+date-released: 2026-08-29
+authors:
+  - family-names: Volkov
+    given-names: Aleksandr
+  - family-names: Pustovoy
+    given-names: Taras
+  - family-names: Istomin
+    given-names: Dmitriy
+  - family-names: Otbetkina
+    given-names: Tatiana
+repository-code: "https://github.com/cornada/evidence-bound-workflow-certification-artifact"

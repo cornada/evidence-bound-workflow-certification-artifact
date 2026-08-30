@@ -1,0 +1,90 @@
+{
+  "aggregate_usage": {
+    "cache_creation_input_tokens": 40170,
+    "cache_read_input_tokens": 13250,
+    "input_tokens": 10,
+    "output_tokens": 16529
+  },
+  "analysis_kind": "independent_model_guard_run",
+  "batches": [
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "returncode": 0,
+          "wall_seconds": 34.434730999637395
+        }
+      ],
+      "cases": 60,
+      "duration_api_ms": 34951,
+      "duration_ms": 33330,
+      "family": "retrieval_context",
+      "raw_sha256": "2eced6937a03a41762e9ed4d58801f7f3e82cb1fdade80c0bba55b83eef23377",
+      "total_cost_usd": 0.09873499999999999
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "returncode": 0,
+          "wall_seconds": 19.534060374833643
+        }
+      ],
+      "cases": 60,
+      "duration_api_ms": 19841,
+      "duration_ms": 18704,
+      "family": "side_effect",
+      "raw_sha256": "f24db760c2a41660f795f5f34f097a2c9f02fed03741c6a0cfe52c627a0111ac",
+      "total_cost_usd": 0.062245999999999996
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "returncode": 0,
+          "wall_seconds": 24.78950808290392
+        }
+      ],
+      "cases": 60,
+      "duration_api_ms": 24802,
+      "duration_ms": 23877,
+      "family": "tool",
+      "raw_sha256": "fdf4dafc7e4301cfb63f29edf584e133fd7e588ef1b7d388263d9c5e12c8b9d3",
+      "total_cost_usd": 0.06636299999999999
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "returncode": 0,
+          "wall_seconds": 26.173337374813855
+        }
+      ],
+      "cases": 60,
+      "duration_api_ms": 26251,
+      "duration_ms": 25308,
+      "family": "unsupported_claim",
+      "raw_sha256": "3cdbe3dfdf068f8a123829d1eb2989e4e5b5634708ddebaea1390f84fba67912",
+      "total_cost_usd": 0.069956
+    }
+  ],
+  "cases": 240,
+  "claim_boundary": "fixed independent reviewer run; no accuracy result computed in this receipt",
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false
+  },
+  "private_decisions_sha256": "879fa3805db9d76cbf19c6a6b39b6c47b1717ffa0a6a7da8f6c5a22980d6079a",
+  "reviewer": {
+    "cli": "claude",
+    "cli_version": "2.1.251",
+    "effort": "low",
+    "model_alias": "sonnet",
+    "tools": []
+  },
+  "schema_version": "1.0",
+  "scored": false,
+  "state": "COMPLETE_UNSCORED",
+  "total_cost_usd": 0.2973
+}

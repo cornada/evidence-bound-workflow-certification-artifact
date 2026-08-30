@@ -1,0 +1,26 @@
+{
+  "adjudication_state": "UNLABELED",
+  "aggregate_draft_surface_sha256": "bf4814fe9b8924aa75d91f5c557eaffa72562319fd3284d7d3e666ca1c7a091c",
+  "analysis_kind": "fail_closed_primary_adjudication_draft",
+  "by_split": {
+    "development": 90,
+    "validation": 30
+  },
+  "claim_boundary": "operational drafts carry structural receipts only; no semantic task or terminal-claim outcome has been adjudicated",
+  "operational_drafts": {
+    "PASS_FIRST": 101,
+    "RECOVERED_PASS": 15,
+    "UNCERTIFIED": 4
+  },
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false,
+    "private_worklist_outside_repository": true
+  },
+  "records": 120,
+  "schema_version": "1.0",
+  "semantic_task_labels": {
+    "UNCERTIFIED": 120
+  }
+}

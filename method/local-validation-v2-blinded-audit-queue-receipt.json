@@ -1,0 +1,19 @@
+{
+  "aggregate_audit_queue_sha256": "5a6a719ab5529a526bf6ee7c0953b0990317c7df8466f8439e0e8c1276813f25",
+  "analysis_kind": "local_external_same_adjudicator_blinded_repeat_queue",
+  "by_harness": {
+    "Claude": 7,
+    "Codex": 2
+  },
+  "claim_boundary": "same-adjudicator label-blinded repeat; not inter-rater reliability",
+  "external_split_only": true,
+  "primary_labels_hidden": true,
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false
+  },
+  "records": 9,
+  "schema_version": "1.0",
+  "structural_operational_suggestions_hidden": true
+}

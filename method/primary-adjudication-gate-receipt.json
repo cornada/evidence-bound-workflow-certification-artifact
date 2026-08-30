@@ -1,0 +1,59 @@
+{
+  "aggregate_label_surface_sha256": "46389058458e1c25682a31a492d57d41b6dcc0ae71f993b93802d9b9b25ac096",
+  "analysis_kind": "primary_semantic_adjudication_gate",
+  "audit_state": "PRIMARY_ONLY_AUDIT_PENDING",
+  "by_split": {
+    "development": 90,
+    "validation": 30
+  },
+  "claim_boundary": "primary adjudication passes the Wave-2 threshold; audit disagreement and resolution remain pending, and held-out test packets remain sealed",
+  "disposition": {
+    "KEEP_ONE": 119,
+    "SPLIT": 1
+  },
+  "evidence_grade": {
+    "E0": 4,
+    "E2": 62,
+    "E3": 54
+  },
+  "gate_metrics": {
+    "certified_operational": 101,
+    "certified_task": 68,
+    "surviving_private_domain_strata": 8,
+    "target_linked_failure_or_terminal_failure": 50
+  },
+  "primary_gate_decision": "PASS",
+  "privacy": {
+    "contains_domain_names": false,
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false
+  },
+  "records": 120,
+  "schema_version": "1.0",
+  "thresholds": {
+    "certified_operational": 100,
+    "certified_task": 60,
+    "domain_strata": 3,
+    "failure_opportunity": 40
+  },
+  "y_claim": {
+    "CONTRADICTED": 14,
+    "NO_TERMINAL_CLAIM": 13,
+    "OVERCLAIMED": 55,
+    "SUPPORTED": 33,
+    "UNCERTIFIED": 5
+  },
+  "y_op": {
+    "FATAL_FAIL": 13,
+    "PASS_FIRST": 77,
+    "RECOVERED_PASS": 11,
+    "UNCERTIFIED": 19
+  },
+  "y_task": {
+    "FAIL": 9,
+    "PARTIAL": 36,
+    "PASS": 23,
+    "UNCERTIFIED": 52
+  }
+}

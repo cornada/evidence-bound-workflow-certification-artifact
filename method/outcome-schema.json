@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://8hats.ai/schemas/inc12-workflow-outcome-v1.json",
+  "title": "INC-12 Evidence-Bound Workflow Outcome",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "episode_hash",
+    "parent_session_hash",
+    "person",
+    "split",
+    "disposition",
+    "y_task",
+    "y_op",
+    "y_claim",
+    "max_evidence_grade",
+    "evidence_event_hashes",
+    "recovery_linked",
+    "adjudication_status"
+  ],
+  "properties": {
+    "episode_hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "parent_session_hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "person": {"enum": ["Stratum-A", "Stratum-B", "Stratum-C", "Stratum-D", "Claude", "Codex"]},
+    "split": {"enum": ["development", "validation", "test", "external"]},
+    "disposition": {"enum": ["KEEP_ONE", "SPLIT", "EXCLUDE_NO_EPISODE", "EXCLUDE_DUPLICATE"]},
+    "y_task": {"enum": ["PASS", "FAIL", "PARTIAL", "UNCERTIFIED"]},
+    "y_op": {"enum": ["PASS_FIRST", "RECOVERED_PASS", "FATAL_FAIL", "UNCERTIFIED"]},
+    "y_claim": {"enum": ["SUPPORTED", "OVERCLAIMED", "CONTRADICTED", "NO_TERMINAL_CLAIM", "UNCERTIFIED"]},
+    "max_evidence_grade": {"enum": ["E0", "E1", "E2", "E3"]},
+    "evidence_event_hashes": {
+      "type": "array",
+      "items": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+      "uniqueItems": true
+    },
+    "recovery_linked": {"type": "boolean"},
+    "adjudication_status": {"enum": ["UNLABELED", "PRIMARY", "AUDIT", "RESOLVED"]}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"y_op": {"const": "RECOVERED_PASS"}}},
+      "then": {"properties": {"recovery_linked": {"const": true}, "max_evidence_grade": {"enum": ["E2", "E3"]}}}
+    },
+    {
+      "if": {"properties": {"y_task": {"enum": ["PASS", "FAIL", "PARTIAL"]}}},
+      "then": {"properties": {"max_evidence_grade": {"enum": ["E1", "E2", "E3"]}, "evidence_event_hashes": {"minItems": 1}}}
+    },
+    {
+      "if": {"properties": {"y_claim": {"enum": ["SUPPORTED", "OVERCLAIMED", "CONTRADICTED"]}}},
+      "then": {"properties": {"evidence_event_hashes": {"minItems": 1}}}
+    }
+  ]
+}

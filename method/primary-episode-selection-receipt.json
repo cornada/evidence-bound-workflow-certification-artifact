@@ -1,0 +1,33 @@
+{
+  "aggregate_selection_sha256": "8f5ed9902f6a891b336dd6f88b850ac8cbf06b2fdc619e617056468cda3f69dd",
+  "analysis_kind": "outcome_blind_primary_episode_selection",
+  "by_person": {
+    "Stratum-A": 13,
+    "Stratum-B": 32,
+    "Stratum-C": 43,
+    "Stratum-D": 32
+  },
+  "by_split": {
+    "development": 90,
+    "validation": 30
+  },
+  "claim_boundary": "selection uses receipt class and event position only; no text, result sign, or semantic outcome inspected",
+  "input_candidates": 2011,
+  "primary_episodes": 120,
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false,
+    "private_selection_outside_repository": true
+  },
+  "schema_version": "1.0",
+  "selection_rule": "one per parent; max receipt rank test>build>verifier>readback>external_status; tie latest event; final tie episode hash",
+  "strongest_receipt_class": {
+    "build": 16,
+    "external_status": 7,
+    "none": 4,
+    "readback": 19,
+    "test": 22,
+    "verifier": 52
+  }
+}

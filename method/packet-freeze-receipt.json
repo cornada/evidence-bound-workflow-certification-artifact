@@ -1,0 +1,38 @@
+{
+  "aggregate_event_structure_sha256": "83a4499358ffce96f2c41146ed33a80aa1ec1ef9708a865e68f522ff4df84170",
+  "analysis_kind": "private_adjudication_packet_freeze",
+  "audit_subset_counts": {
+    "development": 16,
+    "test": 8,
+    "total": 30,
+    "validation": 6
+  },
+  "packets": 150,
+  "person_split_counts": {
+    "Stratum-A::development": 10,
+    "Stratum-A::test": 4,
+    "Stratum-A::validation": 3,
+    "Stratum-B::development": 24,
+    "Stratum-B::test": 8,
+    "Stratum-B::validation": 8,
+    "Stratum-C::development": 32,
+    "Stratum-C::test": 10,
+    "Stratum-C::validation": 11,
+    "Stratum-D::development": 24,
+    "Stratum-D::test": 8,
+    "Stratum-D::validation": 8
+  },
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false,
+    "private_packets_outside_repository": true
+  },
+  "schema_version": "1.0",
+  "split_counts": {
+    "development": 90,
+    "test": 30,
+    "validation": 30
+  },
+  "test_state": "SEALED_UNLABELED"
+}

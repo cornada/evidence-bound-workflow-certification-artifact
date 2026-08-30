@@ -1,0 +1,36 @@
+{
+  "aggregate_candidate_structure_sha256": "d683e48793c362ee6eb5f58f74e691ababe5b9259a3bcaf83cc6b1ce4e1ef315",
+  "analysis_kind": "request_rooted_episode_candidate_reconstruction",
+  "by_person": {
+    "Stratum-A": 203,
+    "Stratum-B": 679,
+    "Stratum-C": 286,
+    "Stratum-D": 843
+  },
+  "by_split": {
+    "development": 1380,
+    "validation": 631
+  },
+  "candidate_episodes": 2011,
+  "claim_boundary": "structural episode candidates and operational suggestions only; no task or claim/evidence label is certified",
+  "episodes_with_branch_continuation_context": 1931,
+  "episodes_with_later_human_context": 1975,
+  "max_candidates_per_session": 222,
+  "operational_suggestions": {
+    "FATAL_FAIL_CANDIDATE": 111,
+    "PASS_FIRST": 1278,
+    "RECOVERED_PASS": 85,
+    "UNCERTIFIED": 537
+  },
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false,
+    "private_candidates_outside_repository": true
+  },
+  "schema_version": "1.0",
+  "sealed_test_packets_not_traversed": 30,
+  "sessions_with_multiple_candidates": 105,
+  "sessions_with_zero_candidates": 0,
+  "source_packets": 120
+}

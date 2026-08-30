@@ -1,0 +1,29 @@
+{
+  "analysis_kind": "local_external_semantic_unseal_after_prediction_freeze",
+  "audit_subset_records": 9,
+  "by_harness": {
+    "Claude": 22,
+    "Codex": 22
+  },
+  "claim_boundary": "semantic evidence opened only after exact external feature/prediction hash verification; no performance result reported",
+  "frozen_prediction_sha256": "e1bff087099a7365c67db16cb1f905e9071799e6db218f8f5609082deff8eabb",
+  "operational_drafts": {
+    "PASS_FIRST": 35,
+    "RECOVERED_PASS": 8,
+    "UNCERTIFIED": 1
+  },
+  "prediction_freeze_verified": true,
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false
+  },
+  "private_primary_sha256": "17a1d50bb2bb04646b1efeedd070de45920d38091a630d76ce4d3394810ad3be",
+  "private_worklist_sha256": "389d4927168f007fea766a36054efc15a11ae3dd64ec4806d87f10d14b44830f",
+  "records": 44,
+  "schema_version": "1.0",
+  "semantic_task_labels": {
+    "UNCERTIFIED": 44
+  },
+  "state": "LOCAL_EXTERNAL_SEMANTIC_ADJUDICATION_OPEN"
+}

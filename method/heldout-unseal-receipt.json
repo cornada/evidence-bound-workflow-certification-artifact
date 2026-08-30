@@ -1,0 +1,25 @@
+{
+  "analysis_kind": "heldout_semantic_unseal_after_prediction_freeze",
+  "audit_subset_records": 8,
+  "claim_boundary": "unsealing occurred only after exact structural/prediction hash verification; no outcome result is reported",
+  "frozen_prediction_sha256": "f919c704c78a5e8e01bbe654909307e532e526981164f9cee4bf622334976504",
+  "operational_drafts": {
+    "PASS_FIRST": 27,
+    "RECOVERED_PASS": 2,
+    "UNCERTIFIED": 1
+  },
+  "prediction_freeze_verified": true,
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false
+  },
+  "private_primary_sha256": "cdd3a21b7938113349c3272d77295b254ca1e73e3f2b4d89cf3af7d4c2a18f04",
+  "private_worklist_sha256": "f018fd5e1fb8e360331bf2af79ffc66c1a18dc9324d3a721906a71e1cafbd1d9",
+  "records": 30,
+  "schema_version": "1.0",
+  "semantic_task_labels": {
+    "UNCERTIFIED": 30
+  },
+  "state": "HELDOUT_SEMANTIC_ADJUDICATION_OPEN"
+}

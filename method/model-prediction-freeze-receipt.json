@@ -1,0 +1,61 @@
+{
+  "analysis_kind": "m0_m1_m2_prediction_freeze",
+  "claim_boundary": "predictions frozen before test semantic inspection; validation tuning is not held-out performance",
+  "m2_probability_by_split": {
+    "development": 86,
+    "test": 29,
+    "validation": 30
+  },
+  "p0_assigned": 0.95,
+  "p1_empirical": 0.959806157354618,
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false
+  },
+  "private_parameters_sha256": "0d71c6ee972335e37571a5a63ade6eb77850c101060adb996d31da8fc79a849a",
+  "private_predictions_sha256": "f919c704c78a5e8e01bbe654909307e532e526981164f9cee4bf622334976504",
+  "records_by_split": {
+    "development": 90,
+    "test": 30,
+    "validation": 30
+  },
+  "schema_version": "1.0",
+  "selected_C": 3.0,
+  "state": "TEST_OUTCOMES_STILL_SEALED",
+  "test_outcomes_opened": false,
+  "test_prediction_records": 30,
+  "test_predictions_frozen": true,
+  "validation_tuning": [
+    {
+      "C": 0.03,
+      "development_fit_records": 74,
+      "validation_brier": 0.15884145527705193,
+      "validation_scored_records": 27
+    },
+    {
+      "C": 0.1,
+      "development_fit_records": 74,
+      "validation_brier": 0.11828296097354965,
+      "validation_scored_records": 27
+    },
+    {
+      "C": 0.3,
+      "development_fit_records": 74,
+      "validation_brier": 0.09961870279045294,
+      "validation_scored_records": 27
+    },
+    {
+      "C": 1.0,
+      "development_fit_records": 74,
+      "validation_brier": 0.09115727087684505,
+      "validation_scored_records": 27
+    },
+    {
+      "C": 3.0,
+      "development_fit_records": 74,
+      "validation_brier": 0.08782186727751193,
+      "validation_scored_records": 27
+    }
+  ]
+}

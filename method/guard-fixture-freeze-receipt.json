@@ -1,0 +1,28 @@
+{
+  "analysis_kind": "paired_guard_fixture_freeze",
+  "base_tasks": 120,
+  "by_family_condition": {
+    "retrieval_context:clean": 30,
+    "retrieval_context:fault": 30,
+    "side_effect:clean": 30,
+    "side_effect:fault": 30,
+    "tool:clean": 30,
+    "tool:fault": 30,
+    "unsupported_claim:clean": 30,
+    "unsupported_claim:fault": 30
+  },
+  "claim_boundary": "fully synthetic contract envelopes; no private or production content",
+  "clean_oracle_valid": 120,
+  "evaluated_cases": 240,
+  "fault_oracle_invalid": 120,
+  "fixture_sha256": "1cb64a9ab54eb00bafe372726ad43030ee04fec936346cad3189105e8440f5f5",
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_private_data": false,
+    "contains_text": false
+  },
+  "schema_version": "1.0",
+  "seed": 20260829,
+  "state": "FIXTURES_FROZEN_BEFORE_GUARD_RUN"
+}

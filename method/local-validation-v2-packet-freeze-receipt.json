@@ -1,0 +1,22 @@
+{
+  "aggregate_event_structure_sha256": "2444fbe7b0260858212b476c43544eeea929cdc2de1912ce25e3e8519acb83d0",
+  "analysis_kind": "local_source_external_private_packet_freeze",
+  "claim_boundary": "private bounded evidence packets only; no semantic task or operational label has been adjudicated",
+  "counts": {
+    "audit_subset": 9,
+    "claude_packets": 22,
+    "codex_packets": 22,
+    "human_requests": 1910,
+    "tool_results": 10907,
+    "tool_uses": 10886
+  },
+  "packets": 44,
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false
+  },
+  "private_manifest_sha256": "2522d5354cdad71be8ec3c5ff22f287e558cdecd46147963ff019f37952a3e4a",
+  "schema_version": "1.0",
+  "state": "PACKETS_FROZEN_SEMANTIC_OUTCOMES_UNOPENED"
+}

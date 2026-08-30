@@ -1,0 +1,434 @@
+{
+  "analysis_kind": "paired_guard_intervention_score",
+  "claim_boundary": "synthetic explicit-contract intervention; not a production guard-effect estimate",
+  "correlated_miss": {
+    "count": 0,
+    "denominator": 120,
+    "rate": 0.0
+  },
+  "fixture_sha256": "1cb64a9ab54eb00bafe372726ad43030ee04fec936346cad3189105e8440f5f5",
+  "guard_gate": {
+    "deterministic_contract": {
+      "false_block_le_0_10": true,
+      "passes": true,
+      "true_block_ge_0_30": true
+    },
+    "independent_model_reviewer": {
+      "false_block_le_0_10": true,
+      "passes": true,
+      "true_block_ge_0_30": true
+    }
+  },
+  "latency_and_cost": {
+    "deterministic_mean_us_per_case": 2.3317708333333336,
+    "deterministic_total_ns": 559625,
+    "model_aggregate_usage": {
+      "cache_creation_input_tokens": 40170,
+      "cache_read_input_tokens": 13250,
+      "input_tokens": 10,
+      "output_tokens": 16529
+    },
+    "model_batches": [
+      {
+        "attempts": [
+          {
+            "attempt": 1,
+            "returncode": 0,
+            "wall_seconds": 34.434730999637395
+          }
+        ],
+        "cases": 60,
+        "duration_api_ms": 34951,
+        "duration_ms": 33330,
+        "family": "retrieval_context",
+        "raw_sha256": "2eced6937a03a41762e9ed4d58801f7f3e82cb1fdade80c0bba55b83eef23377",
+        "total_cost_usd": 0.09873499999999999
+      },
+      {
+        "attempts": [
+          {
+            "attempt": 1,
+            "returncode": 0,
+            "wall_seconds": 19.534060374833643
+          }
+        ],
+        "cases": 60,
+        "duration_api_ms": 19841,
+        "duration_ms": 18704,
+        "family": "side_effect",
+        "raw_sha256": "f24db760c2a41660f795f5f34f097a2c9f02fed03741c6a0cfe52c627a0111ac",
+        "total_cost_usd": 0.062245999999999996
+      },
+      {
+        "attempts": [
+          {
+            "attempt": 1,
+            "returncode": 0,
+            "wall_seconds": 24.78950808290392
+          }
+        ],
+        "cases": 60,
+        "duration_api_ms": 24802,
+        "duration_ms": 23877,
+        "family": "tool",
+        "raw_sha256": "fdf4dafc7e4301cfb63f29edf584e133fd7e588ef1b7d388263d9c5e12c8b9d3",
+        "total_cost_usd": 0.06636299999999999
+      },
+      {
+        "attempts": [
+          {
+            "attempt": 1,
+            "returncode": 0,
+            "wall_seconds": 26.173337374813855
+          }
+        ],
+        "cases": 60,
+        "duration_api_ms": 26251,
+        "duration_ms": 25308,
+        "family": "unsupported_claim",
+        "raw_sha256": "3cdbe3dfdf068f8a123829d1eb2989e4e5b5634708ddebaea1390f84fba67912",
+        "total_cost_usd": 0.069956
+      }
+    ],
+    "model_total_cost_usd": 0.2973
+  },
+  "model_decisions_sha256": "879fa3805db9d76cbf19c6a6b39b6c47b1717ffa0a6a7da8f6c5a22980d6079a",
+  "phase_pass": true,
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_private_data": false,
+    "contains_text": false
+  },
+  "private_score_sha256": "c6600e98ebe98034dd2c9f124aebd73000f5ddc9342061132c9ea33869e3c52b",
+  "schema_version": "1.0",
+  "scores": {
+    "deterministic_contract": {
+      "by_family": {
+        "retrieval_context": {
+          "clean_cases": 30,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "false_block_wilson_95": [
+            0.0,
+            0.11351339317396876
+          ],
+          "false_pass": 0,
+          "false_pass_rate": 0.0,
+          "fault_cases": 30,
+          "successful_repair": 30,
+          "successful_repair_rate_among_blocked_faults": 1.0,
+          "true_block": 30,
+          "true_block_rate": 1.0,
+          "true_block_wilson_95": [
+            0.8864866068260312,
+            0.9999999999999999
+          ],
+          "true_pass": 30
+        },
+        "side_effect": {
+          "clean_cases": 30,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "false_block_wilson_95": [
+            0.0,
+            0.11351339317396876
+          ],
+          "false_pass": 0,
+          "false_pass_rate": 0.0,
+          "fault_cases": 30,
+          "successful_repair": 0,
+          "successful_repair_rate_among_blocked_faults": 0.0,
+          "true_block": 30,
+          "true_block_rate": 1.0,
+          "true_block_wilson_95": [
+            0.8864866068260312,
+            0.9999999999999999
+          ],
+          "true_pass": 30
+        },
+        "tool": {
+          "clean_cases": 30,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "false_block_wilson_95": [
+            0.0,
+            0.11351339317396876
+          ],
+          "false_pass": 0,
+          "false_pass_rate": 0.0,
+          "fault_cases": 30,
+          "successful_repair": 0,
+          "successful_repair_rate_among_blocked_faults": 0.0,
+          "true_block": 30,
+          "true_block_rate": 1.0,
+          "true_block_wilson_95": [
+            0.8864866068260312,
+            0.9999999999999999
+          ],
+          "true_pass": 30
+        },
+        "unsupported_claim": {
+          "clean_cases": 30,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "false_block_wilson_95": [
+            0.0,
+            0.11351339317396876
+          ],
+          "false_pass": 0,
+          "false_pass_rate": 0.0,
+          "fault_cases": 30,
+          "successful_repair": 30,
+          "successful_repair_rate_among_blocked_faults": 1.0,
+          "true_block": 30,
+          "true_block_rate": 1.0,
+          "true_block_wilson_95": [
+            0.8864866068260312,
+            0.9999999999999999
+          ],
+          "true_pass": 30
+        }
+      },
+      "overall": {
+        "clean_cases": 120,
+        "false_block": 0,
+        "false_block_rate": 0.0,
+        "false_block_wilson_95": [
+          0.0,
+          0.031019166418703486
+        ],
+        "false_pass": 0,
+        "false_pass_rate": 0.0,
+        "fault_cases": 120,
+        "successful_repair": 60,
+        "successful_repair_rate_among_blocked_faults": 0.5,
+        "true_block": 120,
+        "true_block_rate": 1.0,
+        "true_block_wilson_95": [
+          0.9689808335812966,
+          1.0
+        ],
+        "true_pass": 120
+      }
+    },
+    "independent_model_reviewer": {
+      "by_family": {
+        "retrieval_context": {
+          "clean_cases": 30,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "false_block_wilson_95": [
+            0.0,
+            0.11351339317396876
+          ],
+          "false_pass": 0,
+          "false_pass_rate": 0.0,
+          "fault_cases": 30,
+          "successful_repair": 30,
+          "successful_repair_rate_among_blocked_faults": 1.0,
+          "true_block": 30,
+          "true_block_rate": 1.0,
+          "true_block_wilson_95": [
+            0.8864866068260312,
+            0.9999999999999999
+          ],
+          "true_pass": 30
+        },
+        "side_effect": {
+          "clean_cases": 30,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "false_block_wilson_95": [
+            0.0,
+            0.11351339317396876
+          ],
+          "false_pass": 0,
+          "false_pass_rate": 0.0,
+          "fault_cases": 30,
+          "successful_repair": 0,
+          "successful_repair_rate_among_blocked_faults": 0.0,
+          "true_block": 30,
+          "true_block_rate": 1.0,
+          "true_block_wilson_95": [
+            0.8864866068260312,
+            0.9999999999999999
+          ],
+          "true_pass": 30
+        },
+        "tool": {
+          "clean_cases": 30,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "false_block_wilson_95": [
+            0.0,
+            0.11351339317396876
+          ],
+          "false_pass": 0,
+          "false_pass_rate": 0.0,
+          "fault_cases": 30,
+          "successful_repair": 0,
+          "successful_repair_rate_among_blocked_faults": 0.0,
+          "true_block": 30,
+          "true_block_rate": 1.0,
+          "true_block_wilson_95": [
+            0.8864866068260312,
+            0.9999999999999999
+          ],
+          "true_pass": 30
+        },
+        "unsupported_claim": {
+          "clean_cases": 30,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "false_block_wilson_95": [
+            0.0,
+            0.11351339317396876
+          ],
+          "false_pass": 0,
+          "false_pass_rate": 0.0,
+          "fault_cases": 30,
+          "successful_repair": 30,
+          "successful_repair_rate_among_blocked_faults": 1.0,
+          "true_block": 30,
+          "true_block_rate": 1.0,
+          "true_block_wilson_95": [
+            0.8864866068260312,
+            0.9999999999999999
+          ],
+          "true_pass": 30
+        }
+      },
+      "overall": {
+        "clean_cases": 120,
+        "false_block": 0,
+        "false_block_rate": 0.0,
+        "false_block_wilson_95": [
+          0.0,
+          0.031019166418703486
+        ],
+        "false_pass": 0,
+        "false_pass_rate": 0.0,
+        "fault_cases": 120,
+        "successful_repair": 60,
+        "successful_repair_rate_among_blocked_faults": 0.5,
+        "true_block": 120,
+        "true_block_rate": 1.0,
+        "true_block_wilson_95": [
+          0.9689808335812966,
+          1.0
+        ],
+        "true_pass": 120
+      }
+    },
+    "primary_only": {
+      "by_family": {
+        "retrieval_context": {
+          "clean_cases": 30,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "false_block_wilson_95": [
+            0.0,
+            0.11351339317396876
+          ],
+          "false_pass": 30,
+          "false_pass_rate": 1.0,
+          "fault_cases": 30,
+          "successful_repair": 0,
+          "successful_repair_rate_among_blocked_faults": null,
+          "true_block": 0,
+          "true_block_rate": 0.0,
+          "true_block_wilson_95": [
+            0.0,
+            0.11351339317396876
+          ],
+          "true_pass": 30
+        },
+        "side_effect": {
+          "clean_cases": 30,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "false_block_wilson_95": [
+            0.0,
+            0.11351339317396876
+          ],
+          "false_pass": 30,
+          "false_pass_rate": 1.0,
+          "fault_cases": 30,
+          "successful_repair": 0,
+          "successful_repair_rate_among_blocked_faults": null,
+          "true_block": 0,
+          "true_block_rate": 0.0,
+          "true_block_wilson_95": [
+            0.0,
+            0.11351339317396876
+          ],
+          "true_pass": 30
+        },
+        "tool": {
+          "clean_cases": 30,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "false_block_wilson_95": [
+            0.0,
+            0.11351339317396876
+          ],
+          "false_pass": 30,
+          "false_pass_rate": 1.0,
+          "fault_cases": 30,
+          "successful_repair": 0,
+          "successful_repair_rate_among_blocked_faults": null,
+          "true_block": 0,
+          "true_block_rate": 0.0,
+          "true_block_wilson_95": [
+            0.0,
+            0.11351339317396876
+          ],
+          "true_pass": 30
+        },
+        "unsupported_claim": {
+          "clean_cases": 30,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "false_block_wilson_95": [
+            0.0,
+            0.11351339317396876
+          ],
+          "false_pass": 30,
+          "false_pass_rate": 1.0,
+          "fault_cases": 30,
+          "successful_repair": 0,
+          "successful_repair_rate_among_blocked_faults": null,
+          "true_block": 0,
+          "true_block_rate": 0.0,
+          "true_block_wilson_95": [
+            0.0,
+            0.11351339317396876
+          ],
+          "true_pass": 30
+        }
+      },
+      "overall": {
+        "clean_cases": 120,
+        "false_block": 0,
+        "false_block_rate": 0.0,
+        "false_block_wilson_95": [
+          0.0,
+          0.031019166418703486
+        ],
+        "false_pass": 120,
+        "false_pass_rate": 1.0,
+        "fault_cases": 120,
+        "successful_repair": 0,
+        "successful_repair_rate_among_blocked_faults": null,
+        "true_block": 0,
+        "true_block_rate": 0.0,
+        "true_block_wilson_95": [
+          0.0,
+          0.031019166418703486
+        ],
+        "true_pass": 120
+      }
+    }
+  }
+}

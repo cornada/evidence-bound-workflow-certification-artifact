@@ -1,0 +1,72 @@
+{
+  "analysis_kind": "heldout_blinded_repeat_agreement_and_resolution",
+  "audit_design": "same_adjudicator_label_blinded_repeat",
+  "audit_records": 8,
+  "claim_boundary": "same-adjudicator test repeatability after predictions were frozen; not inter-rater reliability and not model performance",
+  "disagreements": 2,
+  "final_label_surface_sha256": "3c545b7564534e6b75bc0c6380bf71a25898537fa994f584a2125699e44ec4d7",
+  "final_y_claim": {
+    "OVERCLAIMED": 15,
+    "SUPPORTED": 14,
+    "UNCERTIFIED": 1
+  },
+  "final_y_op": {
+    "FATAL_FAIL": 5,
+    "PASS_FIRST": 18,
+    "RECOVERED_PASS": 4,
+    "UNCERTIFIED": 3
+  },
+  "final_y_task": {
+    "FAIL": 3,
+    "PARTIAL": 13,
+    "PASS": 8,
+    "UNCERTIFIED": 6
+  },
+  "held_out_test_state": "ADJUDICATED_AFTER_PREDICTION_FREEZE",
+  "inter_rater_claim_permitted": false,
+  "joint_outcome_agreement": {
+    "agree": 7,
+    "total": 8
+  },
+  "pre_resolution_agreement": {
+    "disposition": {
+      "agree": 8,
+      "cohen_kappa": null,
+      "proportion": 1.0,
+      "total": 8
+    },
+    "max_evidence_grade": {
+      "agree": 8,
+      "cohen_kappa": 1.0,
+      "proportion": 1.0,
+      "total": 8
+    },
+    "y_claim": {
+      "agree": 7,
+      "cohen_kappa": 0.75,
+      "proportion": 0.875,
+      "total": 8
+    },
+    "y_op": {
+      "agree": 8,
+      "cohen_kappa": 1.0,
+      "proportion": 1.0,
+      "total": 8
+    },
+    "y_task": {
+      "agree": 7,
+      "cohen_kappa": 0.757576,
+      "proportion": 0.875,
+      "total": 8
+    }
+  },
+  "prediction_state": "UNCHANGED_FROZEN",
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false
+  },
+  "resolution_rule": "explicit disagreement resolution; no evidence-grade upgrade; choose the narrower observed label",
+  "resolutions": 2,
+  "schema_version": "1.0"
+}

@@ -1,0 +1,19 @@
+{
+  "aggregate_queue_sha256": "5347f37fe8d2ebc1be07837554999bfa045520b9ea7cfd136f406f9f2a499daa",
+  "analysis_kind": "heldout_blinded_repeat_queue",
+  "by_split": {
+    "test": 8
+  },
+  "claim_boundary": "same-adjudicator label-blinded repeat; not an independent or inter-rater audit",
+  "model_predictions_hidden": true,
+  "primary_labels_hidden": true,
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false
+  },
+  "private_worklist_sha256": "249e81a7b209a686d660c1952bca4c644cef1357d96cb0e8a165140947277116",
+  "records": 8,
+  "schema_version": "1.0",
+  "structural_operational_suggestions_hidden": true
+}

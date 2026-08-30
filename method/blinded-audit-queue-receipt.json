@@ -1,0 +1,24 @@
+{
+  "aggregate_audit_queue_sha256": "6611c4a44b4baf0f8e1d3935fdad501e2c073d3e3838974bb715c1dbedb16a31",
+  "analysis_kind": "blinded_primary_outcome_audit_queue",
+  "by_person": {
+    "Stratum-A": 2,
+    "Stratum-B": 8,
+    "Stratum-C": 8,
+    "Stratum-D": 4
+  },
+  "by_split": {
+    "development": 16,
+    "validation": 6
+  },
+  "held_out_test_audit_records_excluded": 8,
+  "primary_labels_hidden": true,
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false
+  },
+  "records": 22,
+  "schema_version": "1.0",
+  "structural_operational_suggestions_hidden": true
+}

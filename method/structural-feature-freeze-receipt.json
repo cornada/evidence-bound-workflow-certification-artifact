@@ -1,0 +1,41 @@
+{
+  "aggregate_feature_surface_sha256": "21c42a9cd98ebd397ed7532ac689148bd2d841110dcfcc2bb1ed4fc57e9b1aea",
+  "analysis_kind": "outcome_blind_structural_feature_freeze",
+  "by_split": {
+    "development": 90,
+    "test": 30,
+    "validation": 30
+  },
+  "claim_boundary": "structure-only post-run features; no text, result content, outcome, person, domain, model, vendor, path, or raw identifier in this receipt",
+  "feature_names": [
+    "branching_present",
+    "has_failure",
+    "has_linked_recovery",
+    "log1p_distinct_target_scopes",
+    "log1p_failures",
+    "log1p_graph_depth",
+    "log1p_production_calls",
+    "log1p_receipts",
+    "log1p_tool_calls",
+    "log1p_unresolved_failures",
+    "recovery_fraction",
+    "scoped_evidence_fraction",
+    "sidechain_present",
+    "strongest_receipt_rank_scaled"
+  ],
+  "frozen_dev_val_primary_exactly_reproduced": true,
+  "m2_admitted_by_split": {
+    "development": 86,
+    "test": 29,
+    "validation": 30
+  },
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false
+  },
+  "private_feature_table_sha256": "4a54f10402add8478e0fee3d094bc1a60da127b773564f7e45de7271991afcf2",
+  "records": 150,
+  "schema_version": "1.0",
+  "state": "TEST_LABELS_SEALED"
+}

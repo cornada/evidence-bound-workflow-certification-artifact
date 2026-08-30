@@ -1,0 +1,60 @@
+{
+  "aggregate_surface_sha256": "48bbf19aee05277742ce5e0bdf0b4540824d5eb74aba44d2d4c2974242d3f767",
+  "analysis_kind": "outcome_blind_local_claude_codex_validation_snapshot",
+  "by_harness": {
+    "claude": 30,
+    "codex": 30
+  },
+  "claim_boundary": "new source-external contemporary validation candidate cohort; not merged into the original held-out test",
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false
+  },
+  "private_manifest_sha256": "170cc0377b034fa3a46d51311013588ccbb0eaebb18c4e86b1f80a2d381265ed",
+  "records": 60,
+  "scan_counts": {
+    "claude": {
+      "eligible": 30,
+      "inauditable_excluded": 19,
+      "structurally_scanned": 55,
+      "target_leakage_excluded": 6
+    },
+    "codex": {
+      "child_sessions_excluded": 325,
+      "eligible": 577,
+      "inauditable_excluded": 139,
+      "structurally_scanned": 1049,
+      "target_leakage_excluded": 8
+    }
+  },
+  "schema_version": "1.0",
+  "selected_bytes": 593015666,
+  "selected_totals": {
+    "actions": 13860,
+    "api_status_receipts": 1072,
+    "auditable": 60,
+    "build_receipts": 28,
+    "human_requests": 2670,
+    "independent_receipts": 2592,
+    "linked_results": 13881,
+    "production_actions": 2127,
+    "readback_receipts": 40,
+    "recovered_errors": 188,
+    "test_receipts": 265,
+    "tool_errors": 210,
+    "verifier_receipts": 1187
+  },
+  "selection": {
+    "current_target_work_excluded_by_cwd": true,
+    "deterministic_hash_sample": true,
+    "outcome_blind": true,
+    "parent_sessions_only": true,
+    "semantic_outcomes_opened": false
+  },
+  "source_window": {
+    "cutoff_utc": "2026-08-30T04:55:00+00:00",
+    "start_utc": "2026-06-18T00:00:00+00:00"
+  },
+  "state": "RAW_PRIVATE_SNAPSHOT_FROZEN_OUTCOMES_UNOPENED"
+}

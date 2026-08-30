@@ -1,0 +1,74 @@
+{
+  "analysis_kind": "blinded_repeat_agreement_and_wave2_resolution",
+  "audit_design": "same_adjudicator_label_blinded_repeat",
+  "audit_records": 22,
+  "claim_boundary": "agreement is repeatability under label blinding by the same adjudicator, not inter-rater reliability",
+  "disagreements": 1,
+  "final_label_surface_sha256": "e11a86d3939459b00ae82b99a0c70fdaa4a9f03aca0db15def121196d90ea18b",
+  "final_y_claim": {
+    "CONTRADICTED": 14,
+    "NO_TERMINAL_CLAIM": 13,
+    "OVERCLAIMED": 56,
+    "SUPPORTED": 32,
+    "UNCERTIFIED": 5
+  },
+  "final_y_op": {
+    "FATAL_FAIL": 13,
+    "PASS_FIRST": 77,
+    "RECOVERED_PASS": 11,
+    "UNCERTIFIED": 19
+  },
+  "final_y_task": {
+    "FAIL": 9,
+    "PARTIAL": 36,
+    "PASS": 23,
+    "UNCERTIFIED": 52
+  },
+  "held_out_test_state": "SEALED_UNLABELED",
+  "inter_rater_claim_permitted": false,
+  "joint_outcome_agreement": {
+    "agree": 21,
+    "total": 22
+  },
+  "pre_resolution_agreement": {
+    "disposition": {
+      "agree": 22,
+      "cohen_kappa": null,
+      "proportion": 1.0,
+      "total": 22
+    },
+    "max_evidence_grade": {
+      "agree": 22,
+      "cohen_kappa": 1.0,
+      "proportion": 1.0,
+      "total": 22
+    },
+    "y_claim": {
+      "agree": 21,
+      "cohen_kappa": 0.917603,
+      "proportion": 0.954545,
+      "total": 22
+    },
+    "y_op": {
+      "agree": 22,
+      "cohen_kappa": 1.0,
+      "proportion": 1.0,
+      "total": 22
+    },
+    "y_task": {
+      "agree": 22,
+      "cohen_kappa": 1.0,
+      "proportion": 1.0,
+      "total": 22
+    }
+  },
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false
+  },
+  "resolution_rule": "explicit disagreement resolution; no evidence-grade upgrade; choose the narrower observed label",
+  "resolutions": 1,
+  "schema_version": "1.0",
+  "wave2_decision": "PASS"
+}

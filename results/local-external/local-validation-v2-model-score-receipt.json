@@ -1,0 +1,353 @@
+{
+  "analysis_kind": "frozen_original_model_source_external_score",
+  "by_harness": {
+    "Claude": {
+      "primary": {
+        "label_certified": 22,
+        "label_certified_wilson_95": [
+          0.8513451253913791,
+          1.0
+        ],
+        "m1_minus_m2_brier": 0.21047837588212087,
+        "negative": 1,
+        "outcome": "operational_mission_success",
+        "paired_bootstrap_95": {
+          "m1_minus_m2_brier": [
+            0.13651374164800847,
+            0.29265280044111963
+          ],
+          "m1_minus_m2_ece": [
+            0.12103035326647295,
+            0.4171598678764039
+          ],
+          "m1_minus_m2_log_loss": [
+            0.3764860268697153,
+            0.7378453979120635
+          ],
+          "relative_brier_improvement": [
+            0.6060116661830547,
+            0.9579101135084013
+          ]
+        },
+        "paired_coverage": 1.0,
+        "paired_coverage_wilson_95": [
+          0.8513451253913791,
+          1.0
+        ],
+        "paired_metrics": {
+          "m0": {
+            "brier": 0.3245684258618867,
+            "ece_5_equal_width": 0.4599011422330733,
+            "log_loss": 0.8810732679374239
+          },
+          "m1": {
+            "brier": 0.2624666065621048,
+            "ece_5_equal_width": 0.3951563026244717,
+            "log_loss": 0.7255824393302605
+          },
+          "m2": {
+            "brier": 0.05198823067998393,
+            "ece_5_equal_width": 0.06931396822447064,
+            "log_loss": 0.18142651880744282
+          }
+        },
+        "paired_scored": 22,
+        "positive": 21,
+        "relative_brier_improvement": 0.8019243995990687
+      },
+      "records": 22,
+      "strict_task": {
+        "label_certified": 21,
+        "label_certified_wilson_95": [
+          0.7820195416134267,
+          0.991930572378736
+        ],
+        "m1_minus_m2_brier": -0.11469775548421707,
+        "negative": 7,
+        "outcome": "strict_task_completion",
+        "paired_bootstrap_95": {
+          "m1_minus_m2_brier": [
+            -0.29240218205153745,
+            0.04282363615663912
+          ],
+          "m1_minus_m2_ece": [
+            -0.31604946797281036,
+            0.18344400552391738
+          ],
+          "m1_minus_m2_log_loss": [
+            -1.0927047374085823,
+            0.09859640720138152
+          ],
+          "relative_brier_improvement": [
+            -2.2791237044628,
+            0.2641438794932002
+          ]
+        },
+        "paired_coverage": 0.9545454545454546,
+        "paired_coverage_wilson_95": [
+          0.7820195416134267,
+          0.991930572378736
+        ],
+        "paired_metrics": {
+          "m0": {
+            "brier": 0.17324103448683129,
+            "ece_5_equal_width": 0.21139145250684754,
+            "log_loss": 0.5233124953392431
+          },
+          "m1": {
+            "brier": 0.15405015595049043,
+            "ece_5_equal_width": 0.18443727533285476,
+            "log_loss": 0.4820465376179746
+          },
+          "m2": {
+            "brier": 0.2687479114347075,
+            "ece_5_equal_width": 0.2765632625787333,
+            "log_loss": 0.9254950156048449
+          }
+        },
+        "paired_scored": 21,
+        "positive": 14,
+        "relative_brier_improvement": -0.7445481296434346
+      },
+      "underpowered": false
+    },
+    "Codex": {
+      "primary": {
+        "label_certified": 22,
+        "label_certified_wilson_95": [
+          0.8513451253913791,
+          1.0
+        ],
+        "m1_minus_m2_brier": 0.6725973808980967,
+        "negative": 0,
+        "outcome": "operational_mission_success",
+        "paired_bootstrap_95": {
+          "m1_minus_m2_brier": [
+            0.5114554208121407,
+            0.812590803394415
+          ],
+          "m1_minus_m2_ece": [
+            0.4864674290021485,
+            0.7682405550341321
+          ],
+          "m1_minus_m2_log_loss": [
+            2.8359367959028483,
+            6.428155257304836
+          ],
+          "relative_brier_improvement": [
+            0.7600440651373024,
+            0.9586090205178739
+          ]
+        },
+        "paired_coverage": 1.0,
+        "paired_coverage_wilson_95": [
+          0.8513451253913791,
+          1.0
+        ],
+        "paired_metrics": {
+          "m0": {
+            "brier": 0.8138171534753944,
+            "ece_5_equal_width": 0.8741759222433618,
+            "log_loss": 5.58637650733287
+          },
+          "m1": {
+            "brier": 0.7700957723605613,
+            "ece_5_equal_width": 0.8446591296867841,
+            "log_loss": 4.836226137793041
+          },
+          "m2": {
+            "brier": 0.09749839146246454,
+            "ece_5_equal_width": 0.20860336835893428,
+            "log_loss": 0.3029810110193529
+          }
+        },
+        "paired_scored": 22,
+        "positive": 22,
+        "relative_brier_improvement": 0.8733944595441624
+      },
+      "records": 22,
+      "strict_task": {
+        "label_certified": 21,
+        "label_certified_wilson_95": [
+          0.7820195416134267,
+          0.991930572378736
+        ],
+        "m1_minus_m2_brier": 0.10544978536633898,
+        "negative": 8,
+        "outcome": "strict_task_completion",
+        "paired_bootstrap_95": {
+          "m1_minus_m2_brier": [
+            -0.20004206988230824,
+            0.4007074096767307
+          ],
+          "m1_minus_m2_ece": [
+            -0.2075520111128046,
+            0.4663868753261926
+          ],
+          "m1_minus_m2_log_loss": [
+            -0.5681633342289123,
+            3.3143604157988693
+          ],
+          "relative_brier_improvement": [
+            -0.6410119439806068,
+            0.6385819218507681
+          ]
+        },
+        "paired_coverage": 0.9545454545454546,
+        "paired_coverage_wilson_95": [
+          0.7820195416134267,
+          0.991930572378736
+        ],
+        "paired_metrics": {
+          "m0": {
+            "brier": 0.5043752177202779,
+            "ece_5_equal_width": 0.5579281127009671,
+            "log_loss": 2.8592525600403778
+          },
+          "m1": {
+            "brier": 0.4741175716175536,
+            "ece_5_equal_width": 0.535776394140923,
+            "log_loss": 2.5628517300521847
+          },
+          "m2": {
+            "brier": 0.3686677862512146,
+            "ece_5_equal_width": 0.371776633930466,
+            "log_loss": 1.287235852511007
+          }
+        },
+        "paired_scored": 21,
+        "positive": 13,
+        "relative_brier_improvement": 0.22241273405365353
+      },
+      "underpowered": false
+    }
+  },
+  "claim_boundary": "source-external contemporary validation of the frozen estimator; not independent, prospective, person/model, or causal validation",
+  "dependence_recovery_materiality": {
+    "affected_episodes": 14,
+    "bootstrap_95": [
+      0.3558869841203454,
+      0.6983346503314
+    ],
+    "claim_boundary": "estimate change on structurally affected episodes, not a causal recovery effect",
+    "mean_absolute_probability_change": 0.5279276881257929
+  },
+  "final_outcomes_sha256": "be677ba9861c09905766410c90b822c33a14ed7278e9b6cbd1cc822740db5f4b",
+  "frozen_prediction_sha256": "e1bff087099a7365c67db16cb1f905e9071799e6db218f8f5609082deff8eabb",
+  "original_direction_transfer": "REPRODUCED",
+  "parameters_refit": false,
+  "primary": {
+    "label_certified": 44,
+    "label_certified_wilson_95": [
+      0.9197043962415192,
+      1.0
+    ],
+    "m1_minus_m2_brier": 0.4415378783901087,
+    "negative": 1,
+    "outcome": "operational_mission_success",
+    "paired_bootstrap_95": {
+      "m1_minus_m2_brier": [
+        0.33300459648692926,
+        0.5514212815633148
+      ],
+      "m1_minus_m2_ece": [
+        0.36567206770529603,
+        0.5790289625849608
+      ],
+      "m1_minus_m2_log_loss": [
+        1.5379966653212105,
+        3.722642045647117
+      ],
+      "relative_brier_improvement": [
+        0.7545877993379088,
+        0.9339755503413769
+      ]
+    },
+    "paired_coverage": 1.0,
+    "paired_coverage_wilson_95": [
+      0.9197043962415192,
+      1.0
+    ],
+    "paired_metrics": {
+      "m0": {
+        "brier": 0.5691927896686406,
+        "ece_5_equal_width": 0.6670385322382176,
+        "log_loss": 3.2337248876351468
+      },
+      "m1": {
+        "brier": 0.516281189461333,
+        "ece_5_equal_width": 0.6199077161556279,
+        "log_loss": 2.7809042885616506
+      },
+      "m2": {
+        "brier": 0.07474331107122424,
+        "ece_5_equal_width": 0.13700656966849534,
+        "log_loss": 0.24220376491339787
+      }
+    },
+    "paired_scored": 44,
+    "positive": 43,
+    "relative_brier_improvement": 0.8552275143915113
+  },
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false
+  },
+  "private_score_sha256": "bba757180f48c42643449c3d54ded418e7f55a2f88bd524f40cd4e3b15c96c73",
+  "records": 44,
+  "schema_version": "1.0",
+  "strict_task_sensitivity": {
+    "label_certified": 42,
+    "label_certified_wilson_95": [
+      0.8486500156237035,
+      0.987444890050405
+    ],
+    "m1_minus_m2_brier": -0.0046239850589391285,
+    "negative": 15,
+    "outcome": "strict_task_completion",
+    "paired_bootstrap_95": {
+      "m1_minus_m2_brier": [
+        -0.18247546645163304,
+        0.1703860691376833
+      ],
+      "m1_minus_m2_ece": [
+        -0.24236214828046634,
+        0.2307732594650288
+      ],
+      "m1_minus_m2_log_loss": [
+        -0.5617357314307994,
+        1.5452438147401384
+      ],
+      "relative_brier_improvement": [
+        -0.809850945470621,
+        0.42629674706795484
+      ]
+    },
+    "paired_coverage": 0.9545454545454546,
+    "paired_coverage_wilson_95": [
+      0.8486500156237035,
+      0.987444890050405
+    ],
+    "paired_metrics": {
+      "m0": {
+        "brier": 0.3388081261035546,
+        "ece_5_equal_width": 0.33910872675939996,
+        "log_loss": 1.6912825276898107
+      },
+      "m1": {
+        "brier": 0.314083863784022,
+        "ece_5_equal_width": 0.2925262541825102,
+        "log_loss": 1.5224491338350796
+      },
+      "m2": {
+        "brier": 0.3187078488429611,
+        "ece_5_equal_width": 0.3003605792330539,
+        "log_loss": 1.1063654340579259
+      }
+    },
+    "paired_scored": 42,
+    "positive": 27,
+    "relative_brier_improvement": -0.014722135047723389
+  }
+}

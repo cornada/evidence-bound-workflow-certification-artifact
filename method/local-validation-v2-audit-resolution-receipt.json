@@ -1,0 +1,70 @@
+{
+  "analysis_kind": "local_external_same_adjudicator_repeat_and_resolution",
+  "audit_design": "same_adjudicator_label_blinded_repeat",
+  "audit_records": 9,
+  "claim_boundary": "same-adjudicator repeatability under label blinding; not inter-rater reliability",
+  "disagreements": 0,
+  "final_label_surface_sha256": "56988f3a09bbb02ad557beb26fe5a94839e1f8a3383d41a0fca3a2b21cca3417",
+  "final_y_claim": {
+    "NO_TERMINAL_CLAIM": 1,
+    "OVERCLAIMED": 3,
+    "SUPPORTED": 39,
+    "UNCERTIFIED": 1
+  },
+  "final_y_op": {
+    "FATAL_FAIL": 1,
+    "PASS_FIRST": 35,
+    "RECOVERED_PASS": 8
+  },
+  "final_y_task": {
+    "FAIL": 5,
+    "PARTIAL": 10,
+    "PASS": 27,
+    "UNCERTIFIED": 2
+  },
+  "inter_rater_claim_permitted": false,
+  "joint_outcome_agreement": {
+    "agree": 9,
+    "total": 9
+  },
+  "pre_resolution_agreement": {
+    "disposition": {
+      "agree": 9,
+      "cohen_kappa": null,
+      "proportion": 1.0,
+      "total": 9
+    },
+    "max_evidence_grade": {
+      "agree": 9,
+      "cohen_kappa": 1.0,
+      "proportion": 1.0,
+      "total": 9
+    },
+    "y_claim": {
+      "agree": 9,
+      "cohen_kappa": 1.0,
+      "proportion": 1.0,
+      "total": 9
+    },
+    "y_op": {
+      "agree": 9,
+      "cohen_kappa": null,
+      "proportion": 1.0,
+      "total": 9
+    },
+    "y_task": {
+      "agree": 9,
+      "cohen_kappa": 1.0,
+      "proportion": 1.0,
+      "total": 9
+    }
+  },
+  "primary_adjudication_sha256": "c8eb0d359e0466492e06152077962db9532c87d0cad972b235dc6f00c4ed0d9e",
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false
+  },
+  "resolutions": 0,
+  "schema_version": "1.0"
+}

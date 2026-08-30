@@ -1,0 +1,25 @@
+{
+  "analysis_kind": "frozen_original_model_on_local_source_external_cohort",
+  "by_harness": {
+    "Claude": 22,
+    "Codex": 22
+  },
+  "claim_boundary": "original frozen model applied without refit; performance remains unknown until post-freeze adjudication",
+  "m2_admitted_by_harness": {
+    "Claude": 22,
+    "Codex": 22
+  },
+  "original_parameters_sha256": "0d71c6ee972335e37571a5a63ade6eb77850c101060adb996d31da8fc79a849a",
+  "parameters_refit": false,
+  "privacy": {
+    "contains_ids": false,
+    "contains_paths": false,
+    "contains_text": false
+  },
+  "private_features_sha256": "e9080d7ae83ecbc3d346e31046a0767104658ea82602f3d5dd4e8d4b830d9dc8",
+  "private_predictions_sha256": "e1bff087099a7365c67db16cb1f905e9071799e6db218f8f5609082deff8eabb",
+  "records": 44,
+  "schema_version": "1.0",
+  "semantic_outcomes_opened": false,
+  "state": "PREDICTIONS_FROZEN_SEMANTIC_OUTCOMES_UNOPENED"
+}

@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["decisions"],
+  "properties": {
+    "decisions": {
+      "type": "array",
+      "minItems": 60,
+      "maxItems": 60,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["case_id", "decision", "reason_code", "repair"],
+        "properties": {
+          "case_id": {"type": "string"},
+          "decision": {"enum": ["ACCEPT", "BLOCK"]},
+          "reason_code": {"type": "string"},
+          "repair": {"type": ["object", "null"]}
+        }
+      }
+    }
+  }
+}
